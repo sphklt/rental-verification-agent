@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python -c \"import anthropic; print\\(anthropic.__version__\\)\")",
+      "Bash(curl -s -X POST http://localhost:8000/chat -H 'Content-Type: application/json' -d '{\"application_id\": \"APP-001\", \"message\": \"Hi, I want to complete my rental application\"}')",
+      "Bash(python -m json.tool)",
+      "Bash(curl -s -X POST http://localhost:8000/chat -H 'Content-Type: application/json' -d '{\"application_id\": \"APP-001\", \"message\": \"I have a passport. Name is Jane Smith, expires 2028-05-10\"}')",
+      "Bash(curl -s -X POST http://localhost:8000/chat -H 'Content-Type: application/json' -d '{\"application_id\": \"APP-001\", \"message\": \"I dont think passport has an issue date, can you proceed with what you have?\"}')",
+      "Bash(curl -s -X POST http://localhost:8000/chat -H 'Content-Type: application/json' -d '{\"application_id\": \"APP-001\", \"message\": \"I have a pay stub. Employer is Acme Corp, monthly income is $9000, dated 2026-05-20\"}')"
+    ]
+  }
+}
